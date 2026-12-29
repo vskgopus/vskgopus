@@ -8,9 +8,17 @@
 
 ## 👋 About me
 
-I build software that has to be certified before it can fly or drive: partitioned real-time operating systems, board support packages, secure boot and the drivers beneath them.
+I'm a Principal Software Architect at **ALTEN Global Technologies**, with 22+ years in embedded software design and development across avionics and automotive.
 
-My work sits where safety, security and certification meet. In aerospace, I have contributed to programs including the **Airbus A380, A350 and A400M**, and **eVTOL aircraft**, and worked on OASYS, an **ARINC 653** partitioned real-time operating system. In automotive, I led the development of telematics control units for a leading vehicle maker in India. I also mentor teams in programming, cybersecurity and embedded design.
+I work across the full software life cycle to **DO-178B/C**, with deep expertise in:
+
+- **ARINC 653** compliant RTOS architecture
+- **OpenGL**-compatible graphics libraries for safety-critical displays
+- **Embedded security** compliant with DO-326A, including secure boot and secure communication
+
+In avionics, I have contributed to flagship programs such as the **Airbus A380, A350 and A400M**. In automotive, I led the development of **telematics control units** for a leading vehicle maker in India, with a focus on reliability, secure data exchange and real-time performance.
+
+I enjoy building robust, scalable embedded platforms that improve safety and connectivity across industries.
 
 ## 🚀 Projects you can try
 
