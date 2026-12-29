@@ -10,7 +10,7 @@
 
 I build software that has to be certified before it can fly or drive: partitioned real-time operating systems, board support packages, secure boot and the drivers beneath them.
 
-My work sits where safety, security and certification meet. In aerospace, I have developed safety-critical software for the **Airbus A400M** and **eVTOL aircraft**, and taken part in verification and validation (V&V) for the **Airbus A350 and A380**. In automotive, I led the development of telematics control units for a leading vehicle maker in India. I also mentor teams in programming, cybersecurity and embedded design.
+My work sits where safety, security and certification meet. In aerospace, I have contributed to programs including the **Airbus A380, A350 and A400M**, and **eVTOL aircraft**, and worked on OASYS, an **ARINC 653** partitioned real-time operating system. In automotive, I led the development of telematics control units for a leading vehicle maker in India. I also mentor teams in programming, cybersecurity and embedded design.
 
 ## 🚀 Projects you can try
 
